@@ -6,11 +6,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lifelines Health Result</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <script src="script.js" defer></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.5.0/chart.min.js"
+    integrity="sha512-n/G+dROKbKL3GVngGWmWfwK0yPctjZQM752diVYnXZtD/48agpUKLIn0xDQL9ydZ91x6BiOmTIFwWjjFi2kEFg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
 </head>
 
-<body>
+<body class="bg-[url(medical.jpg)]" style="background-size: fill;">
     <header class=" mt-5 z-30 mx-auto w-full max-w-screen-md border border-gray-100 bg-white/80 py-3 shadow
     backdrop-blur-lg md:top-6 md:rounded-3xl lg:max-w-screen-lg">
         <div class="px-4">
@@ -32,9 +34,96 @@
         </div>
     </header>
 
-    <div class="charts">
-        
-    </div>
+    <main>
+        <div class="flex justify-around">
+            <div id="resultBox" class="bg-white h-140 mx-15 my-25 rounded-lg shadow-xl">
+                <h1 class="text-2xl mt-5 ms-5">Your results</h1>
+                <div class="flex justify-between">
+                    <div class="m-5">
+                        <p class="text-lg my-10 mb-2">Age</p>
+                        <input
+                            class="mb-5 border border-slate-200 h-8 rounded-md transition duration-300 ease focus:outline-none focus:border-slate-400 hover:border-slate-300 shadow-sm focus:shadow py2"
+                            type="text">
+                        <p class="text-lg my-3 mb-2">Weight</p>
+                        <input
+                            class="mb-5 border border-slate-200 h-8 rounded-md transition duration-300 ease focus:outline-none focus:border-slate-400 hover:border-slate-300 shadow-sm focus:shadow py2"
+                            type="text">
+                        <p class="text-lg my-3 mb-2">Height</p>
+                        <input
+                            class="mb-5 border border-slate-200 h-8 rounded-md transition duration-300 ease focus:outline-none focus:border-slate-400 hover:border-slate-300 shadow-sm focus:shadow py2"
+                            type="text">
+                        <p class="text-lg my-3 mb-2">Sugar</p>
+                        <input
+                            class="border border-slate-200 h-8 rounded-md transition duration-300 ease focus:outline-none focus:border-slate-400 hover:border-slate-300 shadow-sm focus:shadow py2"
+                            type="text">
+                    </div>
+                    <div class="m-5">
+                        <p class="text-lg my-10 mb-2">Calories</p>
+                        <input
+                            class="mb-5 border border-slate-200 h-8 rounded-md transition duration-300 ease focus:outline-none focus:border-slate-400 hover:border-slate-300 shadow-sm focus:shadow py2"
+                            type="text">
+                        <p class="text-lg my-3 mb-2">Meat protein</p>
+                        <input
+                            class="mb-5 border border-slate-200 h-8 rounded-md transition duration-300 ease focus:outline-none focus:border-slate-400 hover:border-slate-300 shadow-sm focus:shadow py2"
+                            type="text">
+                        <p class="text-lg my-3 mb-2">Plant protein</p>
+                        <input
+                            class="mb-5 border border-slate-200 h-8 rounded-md transition duration-300 ease focus:outline-none focus:border-slate-400 hover:border-slate-300 shadow-sm focus:shadow py2"
+                            type="text">
+                        <p class="text-lg my-3 mb-2">BMI</p>
+                        <input
+                            class="mb-5 border border-slate-200 h-8 rounded-md transition duration-300 ease focus:outline-none focus:border-slate-400 hover:border-slate-300 shadow-sm focus:shadow py2"
+                            type="text">
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow-xl pt-10 px-30 h-140 my-25 mx-15">
+                <div>
+                    <canvas id="myChart" class="w-125 animate__animated animate__bounceIn"></canvas>
+                </div>
+                <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+                <script>
+                    const ctx = document.getElementById('myChart');
+                    new Chart(ctx, {
+                        type: 'radar',
+                        data: {
+                            labels: [
+                                'Age',
+                                'Weight_Kg',
+                                'Height_Cm',
+                                'Sugar_Grams',
+                                'Kcal total / 10',
+                                'Meat_Products_Grams',
+                                'Bmi',
+                                'Plant_Products_Grams'
+                            ],
+                            datasets: [{
+                                label: 'Average Male',
+                                data: [45, 88, 182, 58, 218, 55, 26, 33],
+                                fill: true,
+                                backgroundColor: 'rgba(255, 99, 132, 0.2)',
+                                borderColor: 'rgb(255, 99, 132)',
+                                pointBackgroundColor: 'rgb(255, 99, 132)',
+                                pointBorderColor: '#fff',
+                                pointHoverBackgroundColor: '#fff',
+                                pointHoverBorderColor: 'rgb(255, 99, 132)'
+                            }, {
+                                label: 'Average Female',
+                                data: [44, 74, 169, 42, 167, 37, 25, 25],
+                                fill: true,
+                                backgroundColor: 'rgba(54, 162, 235, 0.2)',
+                                borderColor: 'rgb(54, 162, 235)',
+                                pointBackgroundColor: 'rgb(54, 162, 235)',
+                                pointBorderColor: '#fff',
+                                pointHoverBackgroundColor: '#fff',
+                                pointHoverBorderColor: 'rgb(54, 162, 235)'
+                            }]
+                        },
+                    });
+                </script>
+            </div>
+        </div>
+        </main>
 </body>
 
 </html>
