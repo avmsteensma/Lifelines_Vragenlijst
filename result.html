@@ -35,10 +35,10 @@
     </header>
 
     <main>
-        <div class="flex justify-around">
-            <div id="resultBox" class="bg-white h-140 mx-15 my-25 rounded-lg shadow-xl">
-                <h1 class="text-2xl mt-5 ms-5">Your results</h1>
-                <div class="flex justify-between">
+        <div class="md:flex md:justify-evenly">
+            <div id="resultBox" class="lg:block bg-white h-140 mx-15 my-25 rounded-lg shadow-xl">
+                <h1 class="text-2xl mt-5 ms-5 ">Your results</h1>
+                <div class="flex justify-around">
                     <div class="m-5">
                         <p class="text-lg my-10 mb-2">Age</p>
                         <input
@@ -77,9 +77,9 @@
                     </div>
                 </div>
             </div>
-            <div class="bg-white rounded-lg shadow-xl pt-10 px-30 h-140 my-25 mx-15">
+            <div class="bg-white rounded-lg shadow-xl md:pt-10 px-20 md:h-140 md:my-25 mx-15">
                 <div>
-                    <canvas id="myChart" class="w-125 animate__animated animate__bounceIn"></canvas>
+                    <canvas id="myChart" class="md:w-125 animate__animated animate__bounceIn"></canvas>
                 </div>
                 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
                 <script>
