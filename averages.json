@@ -1,0 +1,24 @@
+{
+    "gender": 0.58,
+    "male": {
+        "age": 545,
+        "weight_kg": 88,
+        "height_cm": 182,
+        "sugar_intake": 58,
+        "kcal_intake": 2185,
+        "animalprotein_intake": 44,
+        "plantprotein_intake": 33,
+        "bmi": 26
+
+    },
+    "female": {
+        "age": 533,
+        "weight_kg": 74,
+        "height_cm": 169,
+        "sugar_intake": 42,
+        "kcal_intake": 1677,
+        "animalprotein_intake": 37,
+        "plantprotein_intake": 25,
+        "bmi": 25
+    }
+}
