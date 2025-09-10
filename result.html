@@ -13,16 +13,16 @@
 </head>
 
 <body class="bg-[url(medical.jpg)]" style="background-size: fill;">
-    <header class=" mt-5 z-30 mx-auto w-full max-w-screen-md border border-gray-100 bg-white/80 py-3 shadow
-    backdrop-blur-lg md:top-6 md:rounded-3xl lg:max-w-screen-lg">
+    <header class=" mt-5 md:mt-10 z-30 mx-auto w-full max-w-screen-md border border-gray-100 bg-white/80 py-3 shadow
+    backdrop-blur-lg md:rounded-3xl lg:max-w-screen-lg">
         <div class="px-4">
             <div class="flex items-center justify-between">
                 <div class="flex shrink-0">
                     <a aria-current="page" class="flex items-center" href="https://www.lifelines.nl/">
-                        <img class="h-5 w-auto" src="logo.svg">
+                        <img class="h-5 ms-5 w-auto" src="logo.svg">
                     </a>
                 </div>
-                <div class="md:flex md:items-center md:justify-center md:gap-5">
+                <div class="me-5 md:flex md:items-center md:justify-center md:gap-5">
                     <a aria-current="page"
                         class="inline-block rounded-lg px-2 py-1 text-sm font-medium text-gray-900 transition-all duration-200 hover:bg-gray-100 hover:text-gray-900"
                         target="_blank" href="#">Dietary Game</a>
@@ -35,10 +35,10 @@
     </header>
 
     <main>
-        <div class="md:flex md:justify-evenly">
-            <div id="resultBox" class="lg:block bg-white h-140 mx-15 my-25 rounded-lg shadow-xl">
-                <h1 class="text-2xl mt-5 ms-5 ">Your results</h1>
-                <div class="flex justify-around">
+        <div class="lg:flex lg:justify-center">
+            <div id="resultBox" class="bg-white lg:h-140 lg:w-155 mx-15 my-15 rounded-lg shadow-xl">
+                <h1 class="text-center text-2xl mt-5 ms-5 ">Your results</h1>
+                <div class="md:flex md:justify-evenly">
                     <div class="m-5">
                         <p class="text-lg my-10 mb-2">Age</p>
                         <input
@@ -77,9 +77,9 @@
                     </div>
                 </div>
             </div>
-            <div class="bg-white rounded-lg shadow-xl md:pt-10 px-20 md:h-140 md:my-25 mx-15">
+            <div class="bg-white rounded-lg shadow-xl md:pt-10 md:px-20 md:h-140 md:my-15 mx-15">
                 <div>
-                    <canvas id="myChart" class="md:w-125 animate__animated animate__bounceIn"></canvas>
+                    <canvas id="myChart" class="lg:w-125 animate__animated animate__bounceIn"></canvas>
                 </div>
                 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
                 <script>
