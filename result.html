@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lifelines Health Result</title>
-    <script src="chart.js"></script>
+    <script src="chart.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.5.0/chart.min.js"
         integrity="sha512-n/G+dROKbKL3GVngGWmWfwK0yPctjZQM752diVYnXZtD/48agpUKLIn0xDQL9ydZ91x6BiOmTIFwWjjFi2kEFg=="
@@ -44,36 +44,44 @@
                     <div class="m-5">
                         <p class="text-lg my-10 mb-2">Age</p>
                         <input
+                            id="putResultAge"
                             class="mb-5 border border-slate-200 h-8 rounded-md transition duration-300 ease focus:outline-none focus:border-slate-400 hover:border-slate-300 shadow-sm focus:shadow py2"
                             type="text">
                         <p class="text-lg my-3 mb-2">Weight</p>
                         <input
+                            id="putResultWeight"
                             class="mb-5 border border-slate-200 h-8 rounded-md transition duration-300 ease focus:outline-none focus:border-slate-400 hover:border-slate-300 shadow-sm focus:shadow py2"
                             type="text">
                         <p class="text-lg my-3 mb-2">Height</p>
                         <input
+                            id="putResultHeight"
                             class="mb-5 border border-slate-200 h-8 rounded-md transition duration-300 ease focus:outline-none focus:border-slate-400 hover:border-slate-300 shadow-sm focus:shadow py2"
                             type="text">
                         <p class="text-lg my-3 mb-2">Sugar</p>
                         <input
+                            id="putResultSugar"
                             class="border border-slate-200 h-8 rounded-md transition duration-300 ease focus:outline-none focus:border-slate-400 hover:border-slate-300 shadow-sm focus:shadow py2"
                             type="text">
                     </div>
                     <div class="m-5">
                         <p class="text-lg my-10 mb-2">Calories</p>
                         <input
+                            id="putResultCalories"
                             class="mb-5 border border-slate-200 h-8 rounded-md transition duration-300 ease focus:outline-none focus:border-slate-400 hover:border-slate-300 shadow-sm focus:shadow py2"
                             type="text">
                         <p class="text-lg my-3 mb-2">Meat protein</p>
                         <input
+                            id="putResultMeat"
                             class="mb-5 border border-slate-200 h-8 rounded-md transition duration-300 ease focus:outline-none focus:border-slate-400 hover:border-slate-300 shadow-sm focus:shadow py2"
                             type="text">
                         <p class="text-lg my-3 mb-2">Plant protein</p>
                         <input
+                            id="putResultPlant"
                             class="mb-5 border border-slate-200 h-8 rounded-md transition duration-300 ease focus:outline-none focus:border-slate-400 hover:border-slate-300 shadow-sm focus:shadow py2"
                             type="text">
                         <p class="text-lg my-3 mb-2">BMI</p>
                         <input
+                            id="putResultBMI"
                             class="mb-5 border border-slate-200 h-8 rounded-md transition duration-300 ease focus:outline-none focus:border-slate-400 hover:border-slate-300 shadow-sm focus:shadow py2"
                             type="text">
                     </div>
