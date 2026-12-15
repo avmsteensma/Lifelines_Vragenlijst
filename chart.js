@@ -1,4 +1,19 @@
-const formData = JSON.parse(localStorage.getItem("formData"));
+// The form submits with GET, so the answers are in the URL (?age=..&weight=..).
+// Prefer those; fall back to localStorage; never crash if both are missing
+// (e.g. someone opens result.html directly).
+function loadFormData() {
+    const params = new URLSearchParams(window.location.search);
+    if ([...params.keys()].length > 0) {
+        return Object.fromEntries(params.entries());
+    }
+    try {
+        return JSON.parse(localStorage.getItem("formData")) || {};
+    } catch (e) {
+        return {};
+    }
+}
+
+const formData = loadFormData();
 console.log(formData);
 
 const putResults = [
@@ -26,7 +41,7 @@ const formDateValues = [
 console.log(formDateValues)
 
 for (let index = 0; index < formDateValues.length; index++) {
-    putResults[index].value = formDateValues[index];
+    putResults[index].value = formDateValues[index] ?? "";
 }
 
 
